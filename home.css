@@ -1,0 +1,392 @@
+.hero {
+    position: relative;
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    background: url(imagenes/home.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center ;
+
+    .heroOverlay {
+        position: absolute;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.414);
+    }
+
+    .heroIn {
+        position: relative;
+        z-index: 1;
+        display: flex;
+        justify-content: flex-end;
+        width: 100%;
+
+        .heroContent {
+            width: 350px;
+            text-align: left;
+            
+            display: flex;
+            flex-direction: column;
+            gap : 2rem;
+            margin-right: 2rem;
+        }
+    }
+
+    h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2.3rem, 4.5vw, 5rem);
+      line-height: 1.02; 
+      font-weight: 900; 
+      color: white;
+    }
+
+    p {
+        color: white;
+        font-size: 1rem;
+        font-weight: 500;
+    }
+}
+
+.section2 {
+    padding: 3rem 1rem;
+
+    .sectionHead {
+       font-family: var(--font-display); 
+       font-size: 0.9rem;
+       padding-left: 0.75rem;
+       border-left: 3px solid var(--navy);
+       margin-bottom: 1.5rem;
+    }
+}
+
+.title2 {
+   font-family: var(--font-display); 
+   font-size: 0.95rem;
+   text-align: center;
+   margin-bottom: 2rem;
+}
+
+.sportIntro {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0 , 1fr));
+    gap : clamp(1.5rem, -0.286rem + 4.762vw, 4rem);
+    padding: 0 20px;
+
+    .sportCard {
+        display: flex;
+        flex-direction: column;
+        gap : 10px;
+        font-weight: 600;
+        font-family: var(--font-display);
+        font-size: 0.7rem;
+       
+    }
+}
+
+.sectionHigh {
+    padding: 1rem;
+    margin-bottom: 2rem;
+
+
+    .highlights {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0 , 1fr));
+        gap : clamp(1.5rem, -0.286rem + 4.762vw, 4rem);
+
+        .highlights1 {
+            padding: 0.5rem 2rem;
+            border-left: 1px solid var(--border-soft);
+
+            h3 {
+                font-family: var(--font-display);
+                font-size: 1em;
+                margin-bottom: 0.75rem;
+
+            }
+
+            li {
+               font-size: 0.9rem; 
+               
+               
+            }
+
+            .t {
+                font-weight: 600;
+                font-family: var(--font-display);
+                margin-bottom: 0.5rem;
+               }
+
+            
+        }
+    }
+}
+
+@media (max-width: 700px) {
+    .sectionHigh  {
+        .highlights {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+
+    }
+
+        .highlights1 {
+            border-left: none;
+            border-top: 1px solid var(--border-soft);
+            padding: 1.5rem 0 0;
+
+            &:first-child {
+                border-top: none;
+                padding-top: 0;
+            }
+        }
+    }
+}
+
+.Banner1 {
+    position: relative;
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    background: url(imagenes/connect.png);
+    background-size: cover;
+    background-position: center ;
+    background-repeat: no-repeat;
+    color: white;
+
+    .bannerOverlay {
+        position: absolute;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.449);
+    }
+
+    .bannerIn {
+        position: relative;
+        display: flex;
+        justify-content: flex-start;
+        width: 100%;
+
+        .bannerContent {
+           max-width: 600px; 
+           padding: 0 clamp(2rem, 0.214rem + 4.762vw, 4.5rem);
+
+           h2 {
+            font-family: var(--font-display);
+            font-size: clamp(2rem, 4vw, 3rem);
+            font-weight: 800;
+            line-height: 1.5;
+            font-style: italic;
+            margin-bottom: 0.9rem;
+           }
+
+           p {
+            font-size: 1.05rem;
+            margin-bottom: 1.25rem;
+           }
+
+           
+        }
+    }
+}
+
+.section3 {
+    padding: 3rem;
+    
+    .sectionTitle {
+        font-family: var(--font-display);
+        margin-bottom: 2rem;
+        text-align: center;
+    }
+}
+
+.list {
+    display: flex;
+    flex-direction: column;
+    gap : 1.7rem;
+    max-width: 820px;
+    margin-inline: auto;
+
+    .listCard {
+        display: grid;
+        grid-template-columns: 300px 1fr;
+        border-radius: var(--radius-lg);
+        background-color: var(--navy);
+        color: white;
+        min-height: 190px;
+        overflow: hidden; /* para el recorte de la foto ^*/
+
+         .cardIn {
+           position: relative;
+           width: 100%;
+           height: 100%; 
+
+           img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+           }
+        }
+
+        .cardBody {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap : 0.5rem;
+            padding: 1.7rem 2.2rem;
+
+            h3 {
+               font-family: var(--font-display); 
+               font-size: 0.95rem;
+               font-style: italic;
+            }
+
+            p {
+               font-size: 0.88rem; 
+               color: rgba(208, 208, 208, 0.9);
+            }
+        }
+    }
+
+    .listCardReverse {
+        grid-template-columns: 1fr 300px;
+
+         .cardIn {
+           width: 100%;
+           height: 100%; 
+
+           
+        }
+
+        .cardBody {
+            text-align: right;
+            align-items: flex-end;
+        }
+    }
+
+}
+
+
+.statsSection {
+   position: relative;
+   min-height: 750px;
+   padding: 3rem; 
+   background: url(imagenes/stats.png);
+   background-size: cover;
+   background-repeat: no-repeat;
+   background-position: center;
+   min-height: 550px;
+
+   .statsOverlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.449);
+   }
+
+   .stats {
+    margin-top: 5rem;
+    position: relative;
+    color: white;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    justify-content: center;
+    gap: 2.5rem 5rem;
+
+    .statItem {
+        display: flex;
+        flex-direction: column;
+        padding-bottom: 0.9rem;
+        
+
+        h3 {
+            border-bottom: 1px solid rgba(255, 255, 255, 0.65);
+            margin-bottom: 0.5rem;
+            font-family: var(--font-display);
+            font-size: 2rem;
+        }
+
+        span {
+           font-weight: 700; 
+           margin-bottom: 0.25rem;
+        }
+
+        p {
+          font-size: 0.8rem; 
+          color: rgba(255, 255, 255, 0.8); 
+        }
+    }
+   }
+}
+
+.power {
+    padding: 5rem 2rem;
+
+    .power1 {
+        display: grid;
+        grid-template-columns: minmax(0 , 0.8fr) minmax(0 , 0.8fr);
+        align-items: center;
+        gap: clamp(2rem, 5vw, 5rem);
+        margin-left: 4rem;
+
+    .ratingCard {
+       background-color: var(--slate-card); 
+       padding: 2.5rem;
+       min-height: 460px;
+       display: flex;
+       flex-direction: column;
+       justify-content: center;
+       gap: 2rem;
+
+
+       .ratingLead {
+        font-size: 0.9rem;
+        line-height: 1.5;
+       }
+
+       .ratingRows {
+        display: flex;
+        flex-direction: column;
+        gap: 0.9rem;
+
+        .ratingRow {
+            display: grid;
+            grid-template-columns: 105px 1fr 56px; /**/
+            align-items: center;
+            gap: 0.75rem;
+            font-size: 0.9rem;
+            font-weight: 600;
+
+            h3 {
+              color: var(--accent-red);  
+              text-align: right;
+            }
+        }
+
+        .ratingLine {
+            height: 2px;
+            background-color: rgba(14, 34, 51, 0.35);
+        
+        }
+       }
+
+       .ratingFoot {
+        font-size: 0.78rem;
+        color: var(--navy-deep);
+       }
+    }
+
+    .powerText {
+        
+
+        h2 {
+          font-family: var(--font-display); 
+          font-size: clamp(2.1rem, 4vw, 3.2rem); 
+          line-height: 1.5;
+          font-weight: 900;
+          color: var(--navy);
+        }
+    }
+   }
+
+}
