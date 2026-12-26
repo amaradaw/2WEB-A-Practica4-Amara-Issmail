@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;900&family=Open+Sans:wght@400;500;600;700&display=swap');
+
 :root {
   --bg-page: #dce6ee;
   --bg-surface: #ffffff;
@@ -11,7 +13,7 @@
   --text-light: #f4f8fb;
   --border-soft: rgba(98, 98, 98, 0.636);
   --font-display: "Montserrat", "Segoe UI", sans-serif;
-  --font-body: "Inter", "Segoe UI", sans-serif;
+  --font-body: "Open Sans", "Segoe UI", sans-serif;
   --container-max: 1120px;
   --radius-md: 12px;
   --radius-lg: 26px;
@@ -35,6 +37,10 @@ body {
     font-family: var(--font-body);
     background-color: var(--bg-page);
 
+}
+
+p {
+    font-family: var(--font-body);
 }
 
 img {
@@ -101,9 +107,9 @@ ul {
     padding: 0.6rem 1.35rem;
     border-radius: 6px;
     font-family: var(--font-display);
-    font-size: 0.75rem;
+    font-size: 0.9rem;
     font-weight: 700;
-    width: 70px;
+    width: 85px;
     
 }
 

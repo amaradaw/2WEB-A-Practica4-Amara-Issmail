@@ -1,6 +1,6 @@
 .hero {
     position: relative;
-    min-height: 600px;
+    min-height: 690px;
     display: flex;
     align-items: center;
     background: url(imagenes/home.png);
