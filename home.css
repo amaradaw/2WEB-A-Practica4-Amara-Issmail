@@ -79,7 +79,16 @@
         font-weight: 600;
         font-family: var(--font-display);
         font-size: 0.7rem;
-       
+
+        .imgcard {
+            transition: transform .3s ease, box-shadow .3s ease;
+        }
+
+        .imgcard:hover {
+            transform: translateY(-12px);  
+            box-shadow: 0 14px 24px rgba(10, 70, 122, .35);
+        }
+        
     }
 }
 
@@ -121,7 +130,7 @@
     }
 }
 
-@media (max-width: 700px) {
+@media (max-width: 750px) {
     .sectionHigh  {
         .highlights {
         grid-template-columns: 1fr;
@@ -389,4 +398,98 @@
     }
    }
 
+}
+
+@media(max-width : 700px) {
+     .hero {
+        min-height: 520px;
+        padding: 3rem 1.5rem;
+
+        .heroIn {
+            justify-content: flex-start;
+        }
+    }
+
+    .sportIntro {
+        grid-template-columns: 1fr;
+
+    }
+
+    .Banner1 {
+        min-height: 480px;
+
+        .bannerIn {
+            .bannerContent {
+                h2 {
+                    line-height: 1.2;
+                }
+            }
+        }
+    }
+
+    .section3 {
+        padding: 3rem 1.25rem;
+    }
+
+    .list {
+        .listCard {
+           grid-template-columns: 1fr;
+
+           .cardIn {
+            min-height: 210px; /*la foto se aparece*/
+           }
+
+           .cardBody {
+             padding: 1.5rem;
+           }
+        }
+
+        .listCardReverse {
+            grid-template-columns: 1fr;
+
+            .cardIn {
+                order: -1; /*la foto se sube arriba*/
+            }
+
+            .cardBody {
+             text-align: left;
+             align-items: flex-start;
+           }
+        }
+    }
+
+    .statsSection {
+        padding: 3rem 1.5rem;
+        min-height: auto;
+
+        .stats {
+            margin-top: 0;
+            gap: 2rem 1.5rem;
+        }
+    }
+
+     .power {
+        padding: 3rem 1.25rem;
+
+        .power1 {
+            grid-template-columns: 1fr;
+            margin-left: 0;
+            gap: 2rem;
+
+            .powerText {
+                order: -1;
+                text-align: center;
+
+                h2 {
+                    line-height: 1.15; 
+                }
+            }
+
+            .ratingCard {
+                padding: 1.5rem;
+                min-height: auto;
+                gap: 1.5rem;  
+            }
+        }
+    }
 }

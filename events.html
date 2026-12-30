@@ -6,13 +6,19 @@
     <title>Events</title>
     <link rel="stylesheet" href="main.css">
     <link rel="stylesheet" href="events.css">
+    <script src="burger.js" defer></script>
 </head>
 <body>
      <header class="header1">
         <div class="container headerIn">
             <img src="imagenes/logo.png">
 
-            <nav class="mainNav">
+            <button class="menu-toggle" id="nav-icon" type="button"
+                aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav class="mainNav" id="primary-navigation">
                 <a href="index.html" >HOME</a>
                 <a href="sport.html">SPORT</a>
                 <a href="events.html" class="active">EVENTS</a>
@@ -36,6 +42,48 @@
                 <p class="heroRight">
                    Discover the most exciting events in the world of adventure sports.<br><br> From international surfing competitions and mountain skiing<br> festivals to spectacular skydiving experiences.
                 </p>
+            </div>
+        </section>
+
+        <section class="pastEditions">
+            <h2>PAST EDITIONS</h2>
+
+            <div class="pastGrid">
+                <div class="pastItem">
+                    <img src="imagenes/campeon1.png">
+                    <h4>Pipeline Surf Competition</h4>
+                    <p>2026 edition</p>
+                </div>
+
+                <div class="pastItem">
+                    <img src="imagenes/campeon2.png">
+                    <h4>Mundaka Surf Challenge</h4>
+                    <p>2026 edition</p>
+                </div>
+
+                <div class="pastItem">
+                    <img src="imagenes/festival1.jpg" alt="Freeride skiing">
+                    <h4>Freeride Ski Festival</h4>
+                    <p>2026 edition</p>
+                </div>
+
+                <div class="pastItem">
+                    <img src="imagenes/festival2.jpg">
+                    <h4>Sierra Nevada Snow Festival</h4>
+                    <p>2026 edition</p>
+                </div>
+
+                <div class="pastItem">
+                    <img src="imagenes/competition3.jpg">
+                    <h4>Dubai Skydiving Festival</h4>
+                    <p>2026 edition</p>
+                </div>
+
+                <div class="pastItem">
+                    <img src="imagenes/competition4.jpg">
+                    <h4>International Skydiving Challenge</h4>
+                    <p>2026 edition</p>
+                </div>
             </div>
         </section>
 
@@ -208,7 +256,7 @@
                             <h4>International Skydiving Challenge</h4>
                         </div>
                         <div class="eventBody">
-                            <img class="eventMap" src="imagenes/skyevent2.jpeg">
+                            <img class="eventMap" src="imagenes/skyevent3.jpeg">
                             <div class="eventDesc">
                                 <p>An international event bringing together experienced skydivers to demonstrate their skills in aerial formations and parachute control. </p><br>
                                 <p>Participants share their knowledge and enjoy a spectacular sporting atmosphere.</p>

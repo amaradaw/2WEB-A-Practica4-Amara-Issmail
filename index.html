@@ -6,13 +6,19 @@
     <title>Extreme Sports</title>
     <link rel="stylesheet" href="main.css">
     <link rel="stylesheet" href="home.css">
+    <script src="burger.js" defer></script>
 </head>
 <body>
     <header class="header1">
         <div class="container headerIn">
             <img src="imagenes/logo.png">
 
-            <nav class="mainNav">
+            <button class="menu-toggle" id="nav-icon" type="button"
+                aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav class="mainNav" id="primary-navigation">
                 <a href="index.html" class="active" >HOME</a>
                 <a href="sport.html">SPORT</a>
                 <a href="events.html">EVENTS</a>
@@ -40,15 +46,15 @@
 
                 <div class="sportIntro">
                     <div class="sportCard">
-                        <img src="imagenes/card1.png">
+                        <img src="imagenes/card1.png" class="imgcard">
                         <span class="card">SURFING</span>
                     </div>
                     <div class="sportCard">
-                        <img src="imagenes/card2.png">
+                        <img src="imagenes/card2.png" class="imgcard">
                         <span class="card">SKIING</span>
                     </div>
                     <div class="sportCard">
-                        <img src="imagenes/card3.png">
+                        <img src="imagenes/card3.png" class="imgcard">
                         <span class="card">SKYDIVING</span>
                     </div>
                 </div>
@@ -111,7 +117,7 @@
                 <div class="bannerContent">
                     <h2>PLAY<br>CONNECT<br>BELONG</h2>
                     <p>Discover new adventures, feel the adrenaline, challenge your limits and step out of your comfort zone.<br><br> Explore the extraordinary and make every moment unforgettable.</p>
-                    <a href="events.html" class="btn btnRed">EXPLORE EVENTS</a>
+                    <a href="events.html" class="btn btnRed">EVENTS</a>
                 </div>
             </div>
         </section>

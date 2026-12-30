@@ -6,13 +6,19 @@
     <title>Contact</title>
     <link rel="stylesheet" href="main.css">
     <link rel="stylesheet" href="contact.css">
+    <script src="burger.js" defer></script>
 </head>
 <body>
     <header class="header1">
         <div class="container headerIn">
             <img src="imagenes/logo.png">
 
-            <nav class="mainNav">
+            <button class="menu-toggle" id="nav-icon" type="button"
+                 aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav class="mainNav" id="primary-navigation">
                 <a href="index.html" >HOME</a>
                 <a href="sport.html">SPORT</a>
                 <a href="events.html" >EVENTS</a>

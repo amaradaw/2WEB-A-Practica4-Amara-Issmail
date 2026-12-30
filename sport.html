@@ -6,6 +6,7 @@
     <title>Sport</title>
     <link rel="stylesheet" href="main.css">
     <link rel="stylesheet" href="sport.css">
+    <script src="burger.js" defer></script>
 </head>
 <body>
     <header class="header1">
@@ -13,7 +14,12 @@
 
              <img src="imagenes/logo.png">
 
-            <nav class="mainNav">
+             <button class="menu-toggle" id="nav-icon" type="button"
+                aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav class="mainNav" id="primary-navigation">
                 <a href="index.html" >HOME</a>
                 <a href="sport.html" class="active">SPORT</a>
                 <a href="events.html">EVENTS</a>
@@ -28,9 +34,42 @@
             <div class="heroOverlay"></div>
             <div class="container heroIn">
                 <h1>EXPLORE THE SPORTS</h1>
+                <h4>Explore the sports in our page and discover how they work<br>Get to know each one of them and get your informations</h4>
                 <div class="heroBtn">
                     <a href="index.html" class="btn btnNavy">EXPLORE</a>
                     <a href="events.html" class="btn btnDark">EVENTS</a>
+                </div>
+            </div>
+        </section>
+
+         <section class="sportNote">
+            <div class="container">
+                <h2 class="sectionTitle">How does it work?</h2>
+
+                <div class="noteList">
+                    <div class="card">
+                        <div class="pic"></div>
+                            <div class="content">
+                                <h3>Surfing</h3>
+                                <p>Surfing involves paddling out into the ocean, positioning yourself to catch a suitable wave and standing up on the surfboard. Once on the wave, surfers use their body movements and balance to control their direction and speed. Learning to read ocean conditions is an important part of the sport.</p>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="pic"></div>
+                         <div class="content">
+                             <h3>Skiing</h3>
+                            <p>Skiing consists of moving down snow-covered slopes using two skis attached to special boots. Skiers control their speed and direction by shifting their weight, turning their legs and using their edges to make controlled movements. Different slopes offer different levels of difficulty.</p>
+                         </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="pic"></div>
+                        <div class="content">
+                            <h3>Skydiving</h3>
+                            <p>Skydiving can help people develop confidence, overcome fears and experience new challenges. It requires concentration, preparation and trust in professional instructors. It also offers a unique perspective of the landscape from above.</p>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
@@ -111,19 +150,45 @@
             </div>
         </section>
 
-        <section class="sportNote">
-            <div class="container">
-                <h2 class="sectionTitle">How does it work?</h2>
 
-                <div class="noteList">
-                    <div class="noteBox">
-                        <p>Surfing involves paddling out into the ocean, positioning yourself to catch a suitable wave and standing up on the surfboard. Once on the wave, surfers use their body movements and balance to control their direction and speed. Learning to read ocean conditions is an important part of the sport.</p>
+        <section class="timeline">
+            <h2 class="sectionTitle">Timeline</h2>
+            <h4 class="sectionTitle">Pioneers who made history by being the first to achieve the extraordinary</h4>
+
+            <div class="timelineList">
+                <div class="timelineItem">
+                    <span class="timelineYear">1797</span>
+                    <div class="persona">
+                        <img src="imagenes/tiempo1.jpg">
+                        <div class="personaInfo">
+                            <span>Skydiving · France</span>
+                            <h3>André-Jacques Garnerin</h3>
+                            <p>He made the first parachute descent, jumping from a balloon over Paris.</p>
+                        </div>
                     </div>
-                    <div class="noteBox">
-                        <p>Skiing consists of moving down snow-covered slopes using two skis attached to special boots. Skiers control their speed and direction by shifting their weight, turning their legs and using their edges to make controlled movements. Different slopes offer different levels of difficulty.</p>
+                </div>
+
+                <div class="timelineItem">
+                    <span class="timelineYear">1868</span>
+                    <div class="persona">
+                        <img src="imagenes/tiempo2.jpg">
+                        <div class="personaInfo">
+                            <span>Skiing · Norway</span>
+                            <h3>Sondre Norheim</h3>
+                            <p>Known as the father of modern skiing, he amazed Christiania with his jumping and turning technique.</p>
+                        </div>
                     </div>
-                    <div class="noteBox">
-                        <p>Skydiving can help people develop confidence, overcome fears and experience new challenges. It requires concentration, preparation and trust in professional instructors. It also offers a unique perspective of the landscape from above.</p>
+                </div>
+
+                <div class="timelineItem">
+                    <span class="timelineYear">1914</span>
+                    <div class="persona">
+                        <img src="imagenes/tiempo3.jpg">
+                        <div class="personaInfo">
+                            <span>Surfing · Australia</span>
+                            <h3>Duke Kahanamoku</h3>
+                            <p>The Hawaiian champion gave surfing exhibitions in Sydney and helped spread the sport worldwide.</p>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -177,7 +242,5 @@
             </div>
         </div>
     </footer>
-
-
 </body>
 </html>
