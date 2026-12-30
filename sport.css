@@ -55,7 +55,6 @@
         justify-content: center;
         align-items: flex-start; 
         gap: 20px;
-        min-height: 480px;  
     }
 
     .card {
@@ -380,4 +379,11 @@
             height: 320px;
         }
     }
+}
+
+@media(max-width : 1200px) {
+     .sportsSection {
+        padding: 3rem 1.25rem;
+     }
+
 }
