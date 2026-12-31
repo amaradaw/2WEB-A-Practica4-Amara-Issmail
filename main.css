@@ -230,48 +230,53 @@ ul {
     background: transparent;
     cursor: pointer;
     z-index: 9;
+
+    span {
+        position: absolute;
+        left: 50%;
+        width: 1.6rem;
+        height: 2px;
+        border-radius: 99px;
+        background: var(--text-light);
+        transform: translateX(-50%);
+        transition: 0.3s ease-out;
+    }
+
+    span:nth-child(1) {
+        top: 15px;
+    }
+
+    span:nth-child(2) {
+        top: 22px;
+    }
+
+    span:nth-child(3) {
+        top: 29px;
+        width: 1.2rem;
+    }
+
+    body.menu-open & span:nth-child(1) {
+        top: 22px;
+        transform: translateX(-50%) rotate(45deg);
+    }
+
+     body.menu-open & span:nth-child(2) {
+        opacity: 0;
+    }
+
+    body.menu-open & span:nth-child(3) {
+        top: 22px;
+        width: 1.6rem;
+        transform: translateX(-50%) rotate(-45deg);
+    }
+
 }
 
-.menu-toggle span {
-    position: absolute;
-    left: 50%;
-    width: 1.6rem;
-    height: 2px;
-    border-radius: 99px;
-    background: var(--text-light);
-    transform: translateX(-50%);
-    transition: 0.3s ease-out;
-}
-
-.menu-toggle span:nth-child(1) { 
-    top: 15px; 
-}
-
-.menu-toggle span:nth-child(2) { 
-    top: 22px; 
-}
-
-.menu-toggle span:nth-child(3) { 
-    top: 29px; width: 1.2rem; 
-}
-
-body.menu-open .menu-toggle span:nth-child(1) {
-    top: 22px;
-    transform: translateX(-50%) rotate(45deg);
-}
-
-body.menu-open  .menu-toggle span:nth-child(2) { 
-    opacity: 0; 
-}
-
-body.menu-open .menu-toggle span:nth-child(3) {
-    top: 22px;
-    width: 1.6rem;
-    transform: translateX(-50%) rotate(-45deg);
-}
 
 @media (max-width: 600px) {
-    .menu-toggle { display: block; }
+    .menu-toggle { 
+        display: block; 
+    }
 
     .mainNav {
         position: fixed;
@@ -287,14 +292,15 @@ body.menu-open .menu-toggle span:nth-child(3) {
         transform: translateX(100%);
         transition: opacity 0.4s ease, visibility 0s linear 0.6s, transform 0.6s ease-in-out;
         counter-reset: nav-item;
+
+        a {
+            width: 100%;
+            font-size: 2rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+            counter-increment: nav-item;
+        }
     }
 
-    .mainNav a {
-        width: 100%;
-        font-size: 2rem;
-        border-bottom: 1px solid rgba(255, 255, 255, 0.15);
-        counter-increment: nav-item;
-    }
 
     .mainNav a::before {
         content: "0" counter(nav-item);
@@ -303,11 +309,14 @@ body.menu-open .menu-toggle span:nth-child(3) {
         color: var(--slate-card);
     }
 
-    body.menu-open .mainNav {
-        opacity: 1;
-        visibility: visible;
-        transform: translateX(0);
-        transition: opacity 0.4s ease, transform 0.4s ease-in-out;
+    body.menu-open  {
+        .mainNav {
+            opacity: 1;
+            visibility: visible;
+            transform: translateX(0);
+            transition: opacity 0.4s ease, transform 0.4s ease-in-out;
+        }
+
     }
 
     html:has(body.menu-open) { 
