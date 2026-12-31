@@ -51,9 +51,9 @@
 
     .noteList {
         display: flex; 
-        flex-wrap: wrap;  
+        flex-wrap: wrap; /* si no caben en fila bajan abajo */
         justify-content: center;
-        align-items: flex-start; 
+        align-items: flex-start; /* asi al hacer hover solo crece la que tocas */
         gap: 20px;
     }
 
@@ -62,12 +62,12 @@
         height: 300px;
         background: white;
         border-radius: 40px;
-        overflow: hidden;
+        overflow: hidden; /* corta lo que se sale de las esquinas redondeadas */
         position: relative;
         cursor: pointer;
         transition: all .5s;
 
-        &::before {
+        &::before { 
             content: "";
             position: absolute;
             width: 40px;
@@ -75,7 +75,7 @@
             left: 260px;
             top: 180px;
             border-bottom-right-radius: 40px;
-            box-shadow: 40px 40px 0 40px white;
+            box-shadow: 40px 40px 0 40px white; /* rellena la curva con sombra */
             z-index: 1;
         }
 
@@ -94,7 +94,7 @@
             background-position: center;
             position: relative;
 
-            &::before {
+            &::before { 
                 content: "";
                 position: absolute;
                 bottom: -40px;
@@ -107,7 +107,7 @@
 
         .content {
             position: relative;
-            top: -40px;
+            top: -40px; /* sube el texto encima del borde blanco */
             padding: 1rem;
             z-index: 2;
 
@@ -208,7 +208,7 @@
                 object-fit: cover;
                 display: block;
                 border-radius: 20px;
-                transition: transform .3s ease, box-shadow .3s ease;
+                transition: transform .3s ease, box-shadow .3s ease; 
             }
 
              .sportPhoto:hover {
@@ -281,7 +281,7 @@
             height: 17px;
             border-radius: 50%;
             background: var(--navy);
-            transform: translateX(-50%);
+            transform: translateX(-50%); /* centra el punto justo en el medio */
         }
     }
 
@@ -312,7 +312,7 @@
             color: white;
             background: rgba(10, 70, 122, .88);
             opacity: 0;
-            transform: translateY(1rem);
+            transform: translateY(1rem); /* escondido abajo hasta el hover */
             transition: opacity .4s ease, transform .4s ease;
 
             span { 

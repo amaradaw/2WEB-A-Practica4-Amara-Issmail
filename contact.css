@@ -3,7 +3,7 @@
     min-height: 590px;
     display: flex;
     align-items: center;
-    justify-content: center;
+    justify-content: center; 
     text-align: center;
     background: url(imagenes/contact.png);
     background-position: center;
@@ -12,7 +12,7 @@
     color: white;
 
     .contactOverlay {
-        position: absolute;
+        position: absolute; 
         inset: 0;
         background: rgba(0, 0 , 0 , 0.4);
     }
@@ -50,8 +50,8 @@
 
     .contactIntro {
        display: grid;
-       grid-template-columns: auto auto;
-       justify-content: center;
+       grid-template-columns: auto auto; /* auto para que p y h2 no se separen de mas */
+       justify-content: center; 
        align-items: center;
        gap: 2.5rem;
        margin-bottom: 2.25rem;
@@ -63,7 +63,7 @@
        
 
        p {
-        max-width: 34ch;
+        max-width: 34ch; /* corta el texto a unos 34 caracteres por linea */
         font-size: 0.86rem;
         color: var(--text-main);
        }
@@ -80,7 +80,7 @@
 
 .contactInfo {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr)); 
     gap: 2rem;
     max-width: 720px;
     margin: 0 auto;
@@ -97,7 +97,7 @@
     .sendBtn {
         border: none;
         cursor: pointer;
-        align-self: center;
+        align-self: center; /* centra solo el boton sin tocar los inputs */
     }
 
     
@@ -118,12 +118,12 @@
 }
 
 .formField input::placeholder,
-.formField textarea::placeholder {
+.formField textarea::placeholder { /* color del texto de pista dentro del campo */
     color: rgba(255, 255, 255, 0.85);
 }
 
 .formField textarea {
-    min-height: 135px;
+    min-height: 135px; /* para que el cuadro de mensaje no quede bajito */
 }
 
 
@@ -194,7 +194,7 @@
 
 }
 
-.info { /**/
+.info { /* esconde el label visualmente pero lo deja para lectores de pantalla */
   position: absolute;
   width: 1px;
   height: 1px;
